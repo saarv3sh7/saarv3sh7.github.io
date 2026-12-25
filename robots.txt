@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saarv3sh7.github.io/sitemap.xml
